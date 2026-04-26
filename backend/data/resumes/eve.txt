@@ -1,0 +1,16 @@
+EVE MARTINEZ
+DevOps Engineer
+
+EXPERIENCE:
+- DevOps Engineer at CloudOps Inc (2020-Present)
+- Container orchestration
+- Infrastructure management
+- CI/CD pipeline setup
+
+SKILLS:
+- Docker, Kubernetes
+- Terraform, Ansible
+- AWS, GCP
+
+EDUCATION:
+- BS Information Technology, Tech University

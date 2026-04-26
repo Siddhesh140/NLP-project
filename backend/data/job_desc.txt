@@ -1,0 +1,2 @@
+Role: NLP Engineer
+Skills: Python, NLP, sklearn, spaCy, transformers, ML pipelines, 3+ years experience

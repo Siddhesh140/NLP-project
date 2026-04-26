@@ -1,0 +1,16 @@
+BOB SMITH
+Software Engineer
+
+EXPERIENCE:
+- Backend Developer at StartupXYZ (2021-Present)
+- Java backend development
+- Some Python scripting for automation
+- REST API development
+
+SKILLS:
+- Java, Python, Spring Boot
+- MySQL, PostgreSQL
+- Git, Linux
+
+EDUCATION:
+- BS Computer Science, State University

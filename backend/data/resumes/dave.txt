@@ -1,0 +1,16 @@
+DAVE WILSON
+Junior Software Developer
+
+EXPERIENCE:
+- Software Engineering Intern at TechStart (2023-2024)
+- Python basics for web development
+- 1 internship in software development
+- Learning JavaScript and React
+
+SKILLS:
+- Python, JavaScript
+- HTML, CSS
+- Git basics
+
+EDUCATION:
+- BS Computer Science, College (in progress)

@@ -1,0 +1,18 @@
+ALICE JOHNSON
+Senior Python ML Engineer
+
+EXPERIENCE:
+- Senior ML Engineer at TechCorp (2020-Present)
+- Built NLP pipelines using spaCy and sklearn
+- Developed text classification models for customer support automation
+- Improved model accuracy from 75% to 92% using transformer-based approaches
+- 5 years of experience in machine learning
+
+SKILLS:
+- Python, NLP, sklearn, spaCy, transformers
+- TensorFlow, Keras, deep learning
+- REST APIs, Docker, cloud deployment
+
+EDUCATION:
+- MS Computer Science, Stanford University
+- BS Mathematics, MIT

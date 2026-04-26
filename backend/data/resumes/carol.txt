@@ -1,0 +1,17 @@
+CAROL DAVIS
+Data Scientist
+
+EXPERIENCE:
+- Data Scientist at DataCorp (2019-Present)
+- Machine learning model development
+- Natural Language Processing projects
+- 4 years of experience in data science
+
+SKILLS:
+- Python, TensorFlow, NLP
+- Pandas, NumPy, scikit-learn
+- Data analysis, visualization
+
+EDUCATION:
+- MS Data Science, University of California
+- BS Statistics, UCLA
